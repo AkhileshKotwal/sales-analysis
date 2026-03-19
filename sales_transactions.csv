@@ -1,0 +1,51 @@
+transaction_id,date,customer_id,customer_name,product,category,quantity,unit_price,revenue,region
+T001,2024-01-03,C101,Alice Fernandez,Wireless Mouse,Electronics,2,29.99,59.98,West
+T002,2024-01-05,C102,Ravi Sharma,Office Chair,Furniture,1,249.99,249.99,North
+T003,2024-01-07,C103,Priya Nair,Notebook Pack,Stationery,5,8.50,42.50,South
+T004,2024-01-08,C104,John Smith,USB-C Hub,Electronics,1,45.00,45.00,East
+T005,2024-01-10,C105,Sara Lee,Standing Desk,Furniture,1,399.00,399.00,West
+T006,2024-01-11,C101,Alice Fernandez,Wireless Mouse,Electronics,2,29.99,59.98,West
+T007,2024-01-12,C106,Tom Brown,Ballpoint Pens,Stationery,10,1.20,12.00,North
+T008,2024-01-13,C107,Meena Iyer,Laptop Stand,Electronics,1,55.00,55.00,South
+T009,2024-01-14,C108,Carlos Diaz,Bookshelf,Furniture,1,189.00,189.00,East
+T010,2024-01-15,C109,Emily Clark,Sticky Notes,Stationery,8,3.25,26.00,West
+T011,2024-01-16,C110,Anil Kumar,Mechanical Keyboard,Electronics,1,89.99,89.99,North
+T012,2024-01-17,C111,Lisa Wang,Ergonomic Chair,Furniture,2,299.00,598.00,South
+T013,2024-01-18,C112,David Kim,Webcam HD,Electronics,1,72.50,72.50,East
+T014,2024-01-19,C103,Priya Nair,,Stationery,3,6.00,18.00,South
+T015,2024-01-20,C113,James Okafor,Desk Lamp,Furniture,2,34.99,69.98,West
+T016,2024-01-21,C114,Fatima Al-Amin,Printer Paper,Stationery,4,12.00,48.00,North
+T017,2024-01-22,C115,Yuki Tanaka,Monitor 24in,Electronics,1,320.00,320.00,East
+T018,2024-01-23,C116,Nina Patel,File Cabinet,Furniture,1,149.99,149.99,South
+T019,2024-01-24,C117,Oscar Ruiz,Highlighters,Stationery,6,2.50,15.00,West
+T020,2024-01-25,C118,Hannah White,Bluetooth Speaker,Electronics,1,65.00,65.00,North
+T021,2024-01-26,C119,Raj Mehta,Coffee Table,Furniture,1,275.00,275.00,East
+T022,2024-01-27,C120,Chloe Martin,Index Cards,Stationery,12,1.80,21.60,South
+T023,2024-01-28,C104,John Smith,USB-C Hub,Electronics,1,45.00,45.00,East
+T024,2024-01-29,C121,Ben Adams,Desk Organiser,Stationery,2,14.50,29.00,West
+T025,2024-01-30,C122,Grace Liu,Gaming Chair,Furniture,1,450.00,450.00,North
+T026,2024-02-01,C123,Arjun Bose,Noise-Cancel Headphones,Electronics,1,199.00,199.00,South
+T027,2024-02-02,C124,Sofia Torres,Whiteboard,Stationery,1,89.00,89.00,East
+T028,2024-02-03,C125,Ethan Hunt,TV Console,Furniture,1,310.00,310.00,West
+T029,2024-02-04,C126,Layla Hassan,Smart Watch,Electronics,,150.00,,North
+T030,2024-02-05,C127,Marco Rossi,Drawer Unit,Furniture,2,99.99,199.98,South
+T031,2024-02-06,C128,Ava Johnson,Gel Pens,Stationery,20,0.95,19.00,East
+T032,2024-02-07,C129,Noah Wilson,External SSD,Electronics,1,109.00,109.00,West
+T033,2024-02-08,C130,Isabella Moore,Sofa,Furniture,1,899.00,899.00,North
+T034,2024-02-09,C131,Liam Taylor,Stapler,Stationery,2,7.99,15.98,South
+T035,2024-02-10,C132,Mia Anderson,Tablet Stand,Electronics,3,22.00,66.00,East
+T036,2024-02-11,C101,Alice Fernandez,Wireless Mouse,Electronics,2,29.99,59.98,West
+T037,2024-02-12,C133,Lucas Thomas,Bookcase,Furniture,1,220.00,220.00,North
+T038,2024-02-13,C134,Amelia Jackson,Correction Tape,Stationery,5,2.20,11.00,South
+T039,2024-02-14,C135,Elijah White,Power Strip,Electronics,2,18.99,37.98,East
+T040,2024-02-15,C136,Charlotte Harris,Lounge Chair,Furniture,1,375.00,375.00,West
+T041,2024-02-16,C137,Oliver Martin,USB Flash Drive,Electronics,4,12.50,50.00,North
+T042,2024-02-17,C138,Ava Davis,Envelopes,Stationery,50,0.15,7.50,South
+T043,2024-02-18,C102,Ravi Sharma,Office Chair,Furniture,1,249.99,249.99,North
+T044,2024-02-19,C139,Sophia Wilson,Ring Light,Electronics,1,49.99,49.99,East
+T045,2024-02-20,C140,William Moore,Corner Desk,Furniture,1,520.00,520.00,West
+T046,2024-02-21,C141,Emma Taylor,Staple Remover,Stationery,3,3.50,10.50,North
+T047,2024-02-22,C142,James Anderson,Smart Plug,Electronics,2,15.99,31.98,South
+T048,2024-02-23,C143,Olivia Jackson,Wardrobe,Furniture,1,649.00,649.00,East
+T049,2024-02-24,C144,Benjamin White,Printer Ink,Stationery,2,24.99,49.98,West
+T050,2024-02-25,C145,Isabella Harris,Webcam HD,Electronics,1,72.50,72.50,North
